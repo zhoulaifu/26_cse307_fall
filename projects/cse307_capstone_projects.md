@@ -10,6 +10,8 @@ Work in three groups of 2, 2, and 3, with one project per group. Use an AI codin
 
 ### Brightspace submission
 
+**Due Sunday, December 13, 2026, at 11:59 a.m. Korea Standard Time (KST).**
+
 One group member uploads `project_submission.txt` to Brightspace. Put the group's GitHub repository URL on the first line and the full name of each group member on a separate line below it. Give the instructor access if the repository is private.
 
 Include these three items at the root of your GitHub repository.
