@@ -24,11 +24,13 @@ Include these three items at the root of your GitHub repository.
 
 Wednesday, December 16, 2026
 
+Groups are numbered in the order they are declared. The first declared group is Group 1, the second is Group 2, and the third is Group 3.
+
 | Group | Time slot |
 | --- | --- |
-| Project 1 | 3:15 to 4:00 PM |
-| Project 2 | 4:00 to 4:45 PM |
-| Project 3 | 4:45 to 5:30 PM |
+| Group 1 | 3:15 to 4:00 PM |
+| Group 2 | 4:00 to 4:45 PM |
+| Group 3 | 4:45 to 5:30 PM |
 
 Use 10 to 15 minutes to present your group's project. Explain how you ran the experiment, then walk through a saved run or test case and show how it supports a finding in your report.
 
